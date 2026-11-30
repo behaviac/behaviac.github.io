@@ -89,7 +89,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 	<li id="menu-item-176" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-176"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/tutorial/">教程</a></li>
 	<li id="menu-item-175" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-175"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/articles/">文章</a></li>
 	<li id="menu-item-66" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-66"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/manual/">手册</a></li>
-	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5//">3.5</a></li>
+	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5/">3.5</a></li>
 	<li id="menu-item-195" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-195"><a href="https://tencent.github.io/behaviac">API</a></li>
 </ul>
 </li>
@@ -268,15 +268,15 @@ Loop的第2次迭代开始，就像第1帧的执行。</p>
 <h2 id="section-4"><span class="ez-toc-section" id="i-7">再进阶</span></h2>
 <p>又有聪明的读者要问了，持续返回“运行”状态的节点固然优化了执行，但其结果就像“阻塞”了BT的执行一样，如果发生了其他“重要”的事情需要处理怎么办？</p>
 <p>在behaviac里至少有多种办法。</p>
-<h3 id="httpwwwbehaviaccomdocszhreferencesattachment"><span class="ez-toc-section" id="i-8">使用<a href="https://tencent.github.io/behaviac/docs/zh/references/attachment/">前置</a></span></h3>
+<h3 id="httpwwwbehaviaccomdocszhreferencesattachment"><span class="ez-toc-section" id="i-8">使用<a href="/language/zh/attachment/">前置</a></span></h3>
 <p><img src="https://tencent.github.io/behaviac/img/references/preaction.png" alt="" /></p>
-<p>每个节点都可以添加<a href="https://tencent.github.io/behaviac/docs/zh/references/attachment/">前置</a>附件或<a href="https://tencent.github.io/behaviac/docs/zh/references/attachment/">后置</a>附件。<br />
+<p>每个节点都可以添加<a href="/language/zh/attachment/">前置</a>附件或<a href="/language/zh/attachment/">后置</a>附件。<br />
 上图的action节点添加了一个前置，两个后置。</p>
-<p>可以添加<a href="https://tencent.github.io/behaviac/docs/zh/references/attachment/">前置</a>附件，并且“执行时机”设为Update或Both，则在每次执行之前都会先执行前置里配置的条件。</p>
-<h3 id="parallelhttpwwwbehaviaccomdocszhreferencesparallel"><span class="ez-toc-section" id="Parallel">使用<a href="https://tencent.github.io/behaviac/docs/zh/references/parallel/">Parallel</a>节点</span></h3>
+<p>可以添加<a href="/language/zh/attachment/">前置</a>附件，并且“执行时机”设为Update或Both，则在每次执行之前都会先执行前置里配置的条件。</p>
+<h3 id="parallelhttpwwwbehaviaccomdocszhreferencesparallel"><span class="ez-toc-section" id="Parallel">使用<a href="/language/zh/parallel/">Parallel</a>节点</span></h3>
 <p><img src="https://tencent.github.io/behaviac/img/concepts/parallel.png" alt="parallel" /></p>
 <p>如上图，可以使用Parallel节点来“一边检查条件，一边执行动作”，该条件作为该动作的“Guard”条件。当该条件失败的时候来结束该处于持续运行状态的动作节点。</p>
-<h3 id="selectormonitorhttpwwwbehaviaccomdocszhreferencesselectormonitor"><span class="ez-toc-section" id="SelectorMonitor">使用<a href="https://tencent.github.io/behaviac/docs/zh/references/selectormonitor/">SelectorMonitor</a>节点</span></h3>
+<h3 id="selectormonitorhttpwwwbehaviaccomdocszhreferencesselectormonitor"><span class="ez-toc-section" id="SelectorMonitor">使用<a href="/language/zh/selectormonitor/">SelectorMonitor</a>节点</span></h3>
 <p><img src="https://tencent.github.io/behaviac/img/concepts/selectormonitor.png" alt="selectormonitor" /></p>
 <ul>
 <li>SelectorMonitor是一个动态的选择节点，和Selector相同的是，它选择第一个success的节点，但不同的是，它不是只选择一次，而是每次执行的时候都对其子节点进行选择。如上图所示，假若它选择了下面有True条件的那个节点（节点7）并且下面的1号Sequence节点在运行状态，下一次它执行的时候，它依然会去检查上面的那个8号条件的子树，如果该条件为真，则终止下面的运行节点而执行9号节点。</li>
@@ -293,8 +293,8 @@ Loop的第2次迭代开始，就像第1帧的执行。</p>
 </ul>
 <p>其中理解运行状态是理解行为树的关键，也是使用好行为树的关键。</p>
 <h2 id="section-6"><span class="ez-toc-section" id="i-10">其他</span></h2>
-<p>上文<a href="https://tencent.github.io/behaviac/docs/zh/articles/concepts/#anotherexample">另一个例子</a>中“demo_running”的例子在安装包及源码里都有提供。最好查看源码，编译运行，自行尝试体会。<br />
-可以查看<a href="https://tencent.github.io/behaviac/docs/zh/articles/directory/">目录说明</a></p>
+<p>上文<a href="/language/zh/concepts/#anotherexample">另一个例子</a>中“demo_running”的例子在安装包及源码里都有提供。最好查看源码，编译运行，自行尝试体会。<br />
+可以查看<a href="/language/zh/directory/">目录说明</a></p>
 <p><img src="https://tencent.github.io/behaviac/img/concepts/demo_running_project.png" alt="demo_running_project" /></p>
 <p>请指定demo_running作为参数或不指定任何参数运行demo_running：</p>
 <p><img src="https://tencent.github.io/behaviac/img/concepts/demo_running_exec.jpg" alt="demo_running_exec" /></p>

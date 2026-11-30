@@ -364,7 +364,7 @@ Files in Workspace have .workspace.xml as their extension names. They are in cha
 <p>To support some special application, behaviac also adds Interrupted Condition for Combination nodes like Sequence node and Selector node. Adding Interrupted Condition is to let Sequence node decides whether to execute the current node when it executes every child node in sequence according to the execution result of Interrupted Condition.</p>
 <p><img src="/img/overview/interupt.png" alt="" /></p>
 <p>In Designer users can use mouse to drag these nodes into the newly created Behavior Tree. Also to drag Preaction and Postaction attachments to the specific node.</p>
-<h3 id="prefab"><span class="ez-toc-section" id="PrefabPermalink">Prefab<a class="header-link" title="Permalink" href="/docs/en/articles/overview/#prefab"><span class="sr-only">Permalink</span><i class="fa fa-link"></i></a></span></h3>
+<h3 id="prefab"><span class="ez-toc-section" id="PrefabPermalink">Prefab<a class="header-link" title="Permalink" href="/language/zh/overview/#prefab"><span class="sr-only">Permalink</span><i class="fa fa-link"></i></a></span></h3>
 <p>behaviac’s Designer provides Prefab function to let users use Behavior Trees that are already edited for convenience purposes.<br />
 The mechanism of behaviac Prefab is similar to Unity engine’s Prefab. If Prefab is used and a node’s property of this Prefab is changed in the location that the Prefab is used, an Instance of this Prefab is created in the Behavior Tree that the Prefab is located. Any node’s property of the Prefab is changed; other Behavior Trees that use this prefab is would change accordingly. If none of the node’s property of the prefab is changed, it will keep the same property as the parent prefab.<br />
 In Designer user can save Behavior Trees that are edited as Prefabs. Prefabs would be in the Prefabs directory to distinguish from Behavior Trees that projects need (in Behaviors directory).</p>
@@ -393,7 +393,7 @@ In Designer user can save Behavior Trees that are edited as Prefabs. Prefabs wou
 <p><img src="/img/articles/selector_monitor.png" alt="" /></p>
 <h4 id="event-attachment"><span class="ez-toc-section" id="Event_Attachment">Event Attachment</span></h4>
 <p>Event as an attachment is mainly used when the game logic sends out Event; after receiving the respond, it interrupts the current ongoing Behavior Tree and switch to another Behavior Tree that is set.</p>
-<p>请详看文档《<a href="/docs/zh/tutorials/tutorial11_event/">事件处理</a>》。</p>
+<p>请详看文档《<a href="/language/zh/tutorial11_event/">事件处理</a>》。</p>
 <h3 id="hot-loading"><span class="ez-toc-section" id="Hot-loading">Hot-loading</span></h3>
 <p>behaviac Designer and Runtime library both support Hot-loading, but only for Behavior Tree files that are in XML and BSON formats.<br />
 In the Designer, whenever the Behavior Tree file that is currently open is changed outside of the Designer for whatever reason, it would refresh automatically in the Designer.<br />

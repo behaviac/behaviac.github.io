@@ -89,7 +89,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 	<li id="menu-item-176" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-176"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/tutorial/">教程</a></li>
 	<li id="menu-item-175" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-175"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/articles/">文章</a></li>
 	<li id="menu-item-66" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-66"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/manual/">手册</a></li>
-	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5//">3.5</a></li>
+	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5/">3.5</a></li>
 	<li id="menu-item-195" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-195"><a href="https://tencent.github.io/behaviac">API</a></li>
 </ul>
 </li>
@@ -157,7 +157,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 <p>对于行为树的调试，behaviac提供了连调和离线调试两大功能。</p>
 <p>连调功能是在游戏运行的时候，编辑器可以连上游戏，实时的查看树的运行情况、变量的当前值并可以设置断点等；而离线调试实际上是回放运行时所产生的log。</p>
 <p>本教程主要介绍连调的过程和相关的功能说明，离线调试可以参考文章《<a href="https://tencent.github.io/behaviac/language/zh/debugging_desc/">调试功能的说明</a>》。</p>
-<p>连调需要游戏是开发版本（即宏BEHAVIAC_RELEASE没有被定义），发布版本下没有连调的功能，可以参考文章《<a href="https://tencent.github.io/behaviac/language/zh/tutorial10_performence/">版本说明</a>》和《<a href="https://tencent.github.io/behaviac/language/zh/config/">开发功能开关</a>》。</p>
+<p>连调需要游戏是开发版本（即宏BEHAVIAC_RELEASE没有被定义），发布版本下没有连调的功能，可以参考文章《<a href="/language/zh/performence/">版本说明</a>》和《<a href="https://tencent.github.io/behaviac/language/zh/config/">开发功能开关</a>》。</p>
 <p>打开目录<a href="https://github.com/Tencent/behaviac/blob/master/tutorials/tutorial_7/workspace">tutorials/tutorial_7/workspace</a>中的工作区，并打开类型信息浏览器，可以看到类FirstAgent有一个成员属性p1和两个成员方法Start和Wait，如下图所示：</p>
 <p id="YtsrrmN"><img class="size-full wp-image-1813 aligncenter" src="https://tencent.github.io/behaviac/contents/data/2017/03/img_58cb9ab2eef0f.png" alt="" srcset="https://tencent.github.io/behaviac/contents/data/2017/03/img_58cb9ab2eef0f.png 612w, https://tencent.github.io/behaviac/contents/data/2017/03/img_58cb9ab2eef0f-250x300.png 250w" sizes="(max-width: 612px) 100vw, 612px" /></p>
 <p>点击上图右下方的应用按钮，在生成的FirstAgent.cpp文件中，填写Start和Wait的方法内容如下代码所示：</p>
@@ -229,7 +229,7 @@ behaviac::EBTStatus FirstAgent::Wait()
 <p>在属性窗口中，可以查看当前实例的所有成员属性及其当前值，如下图所示：</p>
 <p id="NgzRIhh"><img class="size-full wp-image-1823 aligncenter" src="https://tencent.github.io/behaviac/contents/data/2017/03/img_58cbac32b3d92.png" alt="" srcset="https://tencent.github.io/behaviac/contents/data/2017/03/img_58cbac32b3d92.png 829w, https://tencent.github.io/behaviac/contents/data/2017/03/img_58cbac32b3d92-300x30.png 300w, https://tencent.github.io/behaviac/contents/data/2017/03/img_58cbac32b3d92-768x77.png 768w" sizes="(max-width: 829px) 100vw, 829px" /></p>
 <p>为了方便调试，可以在上图中手工修改属性的值，该值会被发送到程序端，影响行为树的执行。</p>
-<p>有关连调的使用还可以参考<a href="http://bbs.behaviac.com/index.php/tag/%E8%BF%9E%E8%B0%83">连调相关常见问题</a>。</p>
+<p>有关连调的使用还可以参考<a href="/language/zh/tag/%e8%bf%9e%e8%b0%83/">连调相关常见问题</a>。</p>
 <p>本教程相关的工作区和代码工程详见源码包的目录<a href="https://github.com/Tencent/behaviac/blob/master/tutorials/tutorial_7">tutorials/tutorial_7</a>。</p>
                                             </div><!-- .entry-content -->
 

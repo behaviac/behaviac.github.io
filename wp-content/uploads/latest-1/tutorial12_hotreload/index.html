@@ -89,7 +89,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 	<li id="menu-item-176" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-176"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/tutorial/">教程</a></li>
 	<li id="menu-item-175" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-175"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/articles/">文章</a></li>
 	<li id="menu-item-66" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-66"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/manual/">手册</a></li>
-	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5//">3.5</a></li>
+	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5/">3.5</a></li>
 	<li id="menu-item-195" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-195"><a href="https://tencent.github.io/behaviac">API</a></li>
 </ul>
 </li>
@@ -156,7 +156,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
                         <p id="section">behaviac组件中的编辑器和运行时库都支持热加载，但是只针对XML/BSON格式的行为树文件。</p>
 <p>在编辑器中，只要当前打开的行为树文件在编辑器外由于某种原因得到修改（例如，通过项目中的文件版本管理系统强制同步行为树文件，或者通过文本编辑器强制修改行为树XML文件等），那么都可以自动的在编辑器中得到刷新。</p>
 <p>对于运行时端（或程序端），只要在编辑器中修改了行为树文件并重新导出，那么在游戏运行过程中不用退出游戏，最新导出的行为树就可以自动进行加载。这样可以及时查看或使用行为树最新的修改效果。</p>
-<p>行为树的更新执行流程请参考<a href="https://tencent.github.io/behaviac/docs/zh/tutorials/tutorial13_updateloop/">更新流程</a>。</p>
+<p>行为树的更新执行流程请参考<a href="/language/zh/tutorial13_updateloop/">更新流程</a>。</p>
 <p>为了启动热加载功能，需要确保在运行时端直接或间接调用了Workspace::DebugUpdate()函数，有两种方式：</p>
 <ul>
 <li>如果Agent的行为树是通过调用Workspace::Update()来集中执行的，则无需额外调用Workspace::DebugUpdate()函数</li>

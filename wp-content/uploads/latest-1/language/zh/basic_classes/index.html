@@ -89,7 +89,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 	<li id="menu-item-176" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-176"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/tutorial/">教程</a></li>
 	<li id="menu-item-175" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-175"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/articles/">文章</a></li>
 	<li id="menu-item-66" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-66"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/manual/">手册</a></li>
-	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5//">3.5</a></li>
+	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5/">3.5</a></li>
 	<li id="menu-item-195" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-195"><a href="https://tencent.github.io/behaviac">API</a></li>
 </ul>
 </li>
@@ -158,16 +158,16 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 <p>Workspace类主要用于管理类型信息的导出，加载、卸载、执行、停止执行行为树，设置时间和帧数等。</p>
 <ul>
 <li>GetInstance() ：用于获取Workspace的单件实例。</li>
-<li>ExportMetas(const char*) ：导出类型信息文件到指定的路径，详见文档《<a href="/wp-content/uploads/latest-1/language/zh/basic_classes/{{site.url}}{{site.baseurl}}/docs/zh/tutorials/tutorial3_1_meta_cpp_register/">C++运行时端中类型信息的注册和导出</a>》。</li>
+<li>ExportMetas(const char*) ：导出类型信息文件到指定的路径，详见文档《<a href="/language/zh/tutorial3_1_meta_cpp_register/">C++运行时端中类型信息的注册和导出</a>》。</li>
 <li>SetFilePath(const char*) ：用于加载行为树时指定行为树文件所在的目录。</li>
 <li>SetFileFormat(EFileFormat) ：用于指定加载行为树文件的格式，包括Xml、Bson、Cpp/Cs、Default。其中Default表示先尝试加载Xml格式，如果找不到再尝试加载Bson格式，最后尝试加载Cpp/Cs格式，这个功能可用于行为树的热更新。</li>
-<li>Update() ：用于执行所有Agent的当前行为树，行为树的执行也可以不通过该API，可以自己单独调用Agent的btexec()方法，详见文档《<a href="/wp-content/uploads/latest-1/language/zh/basic_classes/{{site.url}}{{site.baseurl}}/docs/zh/tutorials/tutorial13_updateloop/">运行时端的更新流程</a>》。</li>
+<li>Update() ：用于执行所有Agent的当前行为树，行为树的执行也可以不通过该API，可以自己单独调用Agent的btexec()方法，详见文档《<a href="/language/zh/tutorial13_updateloop/">运行时端的更新流程</a>》。</li>
 <li>DebugUpdate() ：用于执行调试和热加载相关的方法，如果已经使用了Update()方法来执行，则连调或热加载时就不需要再调用该DebugUpdate()方法。</li>
 <li>SetIsExecAgents(bool) ：用于停止/继续执行所有Agent的当前行为树，前提是行为树是执行是通过Update()方法发起的。如果是自己单独调用Agent的btexec()方法，则通过Agent的SetActive(bool)方法来停止/继续执行。</li>
 <li>SetTimeSinceStartup(double) ：用于设置游戏从启动到当前的总时间，该总时间主要用于时间、等待时间等与时间有关的节点的执行。如果不每帧设置该值，这些节点将不会正常工作。</li>
 <li>SetFrameSinceStartup(int) ：用于设置游戏从启动到当前的总帧数，该总帧数主要用于帧数、等待帧数等与帧数有关的节点的执行。如果不每帧设置该值，这些节点将不会正常工作。</li>
 </ul>
-<p>具体的代码可以查看<a href="/wp-content/uploads/latest-1/language/zh/basic_classes/{{site.repository}}/blob/master/inc/behaviac/base/workspace.h">behaviac/base/workspace.h</a></p>
+<p>具体的代码可以查看<a href="https://github.com/Tencent/behaviac/blob/master/inc/behaviac/base/workspace.h">behaviac/base/workspace.h</a></p>
 <h3>Agent类</h3>
 <p>静态方法：</p>
 <ul>
@@ -191,9 +191,9 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 <li>SetIdFlag(uint32_t) ：用于设置连调时是否需要跟踪该Agent。通过静态方法SetIdMask()设置全部Agent的Mask值，然后再通过SetIdFlag()设置当前Agent的Flag值。如果IsMasked()返回为真，则表明需要跟踪该Agent。</li>
 <li>SetName(const char*) ：用于设置名字。</li>
 </ul>
-<p>具体的代码可以查看<a href="/wp-content/uploads/latest-1/language/zh/basic_classes/{{site.repository}}/blob/master/inc/behaviac/agent/agent.h">behaviac/agent/agent.h</a></p>
+<p>具体的代码可以查看<a href="https://github.com/Tencent/behaviac/blob/master/inc/behaviac/agent/agent.h">behaviac/agent/agent.h</a></p>
 <h3>Config类</h3>
-<p>详见文档《<a href="/wp-content/uploads/latest-1/language/zh/basic_classes/{{site.url}}{{site.baseurl}}/docs/zh/articles/config/">开发功能开关</a>》。</p>
+<p>详见文档《<a href="/language/zh/config/">开发功能开关</a>》。</p>
                                             </div><!-- .entry-content -->
 
                 	                </div>

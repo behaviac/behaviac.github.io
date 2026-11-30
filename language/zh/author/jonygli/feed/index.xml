@@ -740,11 +740,11 @@ static unsigned short GetSocketPort();
 static bool IsHotReload();
 static void SetHotReload(bool bHotReload);
 };</pre>
-<p>具体的代码可以查看<a href="{{site.repository}}/blob/master/inc/behaviac/base/workspace.h">behaviac/base/workspace.h</a></p>
+<p>具体的代码可以查看<a href="https://github.com/Tencent/behaviac/blob/master/inc/behaviac/base/workspace.h">behaviac/base/workspace.h</a></p>
 <h2>Unity</h2>
 <p>C#下同名函数的意义和Cpp一样，此外，<code>IsSuppressingNonPublicWarning</code>是个用来控制是否输出非public成员的警告。</p>
 <p>当<code>IsSuppressingNonPublicWarning</code>为true的时候，Agent的成员（field，method，property）如果不是public的，则输出警告信息，从而可以修改其为public，这样的话，当使用导出格式为c#时其效率就是最高的，而且没有GC Alloc。</p>
-<p>具体的代码请查看<a href="{{site.repository}}/blob/master/integration/unity/Assets/Scripts/behaviac/runtime/Workspace.cs">behaviac/runtime/workspace.cs</a></p>
+<p>具体的代码请查看<a href="https://github.com/Tencent/behaviac/blob/master/integration/unity/Assets/Scripts/behaviac/runtime/Workspace.cs">behaviac/runtime/workspace.cs</a></p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>/config/feed/</wfw:commentRss>

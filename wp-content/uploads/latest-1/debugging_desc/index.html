@@ -89,7 +89,7 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 	<li id="menu-item-176" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-176"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/tutorial/">教程</a></li>
 	<li id="menu-item-175" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-175"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/articles/">文章</a></li>
 	<li id="menu-item-66" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-66"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/manual/">手册</a></li>
-	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5//">3.5</a></li>
+	<li id="menu-item-1270" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1270"><a href="https://tencent.github.io/behaviac/language/zh/category/docs/3.5/">3.5</a></li>
 	<li id="menu-item-195" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-195"><a href="https://tencent.github.io/behaviac">API</a></li>
 </ul>
 </li>
@@ -161,16 +161,16 @@ body.custom-background { background-image: url("https://tencent.github.io/behavi
 <p><img class="alignnone size-medium wp-image-626" src="https://tencent.github.io/behaviac/contents/data/2016/06/off-300x225.png" alt="off" width="300" height="225" srcset="https://tencent.github.io/behaviac/contents/data/2016/06/off-300x225.png 300w, https://tencent.github.io/behaviac/contents/data/2016/06/off-768x576.png 768w, https://tencent.github.io/behaviac/contents/data/2016/06/off.png 1024w" sizes="(max-width: 300px) 100vw, 300px" /></p>
 <p>在离线调试里，可以模拟游戏的运行，甚至可以设断点，然后查看变量的当前值，可以查看树的执行情况。</p>
 <p>文件_behaviac_$_.log只在开发版本下产生，或者是Config::IsLogging为true时产生。</p>
-<p>可以参考：<a href="https://tencent.github.io/behaviac/language/zh/tutorial10_performence/">优化与性能</a>和<a href="https://tencent.github.io/behaviac/language/zh/config/">开发功能开关</a>。</p>
+<p>可以参考：<a href="/language/zh/performence/">优化与性能</a>和<a href="https://tencent.github.io/behaviac/language/zh/config/">开发功能开关</a>。</p>
 <h2>连调</h2>
 <p>连调功能是指在游戏运行的时候，编辑器可以连上游戏，实时的查看树的运行情况，变量的当前值，可以设断点等。而离线调试实际上是回放运行时产生的log。</p>
-<p>和上面离线调试时需要在开发版本下一样，连调同样需要游戏是开发版本，发布版本下没有连调的功能。可以参考：<a href="https://tencent.github.io/behaviac/language/zh/tutorial10_performence/">版本说明</a>和<a href="https://tencent.github.io/behaviac/language/zh/config/">开发功能开关</a>。</p>
+<p>和上面离线调试时需要在开发版本下一样，连调同样需要游戏是开发版本，发布版本下没有连调的功能。可以参考：<a href="/language/zh/performence/">版本说明</a>和<a href="https://tencent.github.io/behaviac/language/zh/config/">开发功能开关</a>。</p>
 <p>除此之外，还需要下面的事项：</p>
 <ol>
 <li>请检查Agent::SetIdMask 和 Agent::SetIdFlag的调用是否合适。IdFlag和IdMask都是int，IdMask是个公用的Mask，而IdFlag是设置给某个Agent实例的，当(IdFlag &amp; IdMask)!= 0的时候，该Agent才被调试。</li>
-<li>请确保游戏确实在更新，具体可以参考<a href="https://tencent.github.io/behaviac/docs/zh/tutorials/tutorial13_updateloop/" target="_blank" rel="nofollow">更新流程</a>。Workspace::DebugUpdate需要被调用，如果只是调用Agent::btexec来更新，则连调功能不能正常工作。</li>
+<li>请确保游戏确实在更新，具体可以参考<a href="/language/zh/tutorial13_updateloop/" target="_blank" rel="nofollow">更新流程</a>。Workspace::DebugUpdate需要被调用，如果只是调用Agent::btexec来更新，则连调功能不能正常工作。</li>
 </ol>
-<p>有问题可以参考<a href="http://bbs.behaviac.com/index.php/tag/%E8%BF%9E%E8%B0%83">连调相关常见问题</a></p>
+<p>有问题可以参考<a href="/language/zh/tag/%e8%bf%9e%e8%b0%83/">连调相关常见问题</a></p>
                                             </div><!-- .entry-content -->
 
                 	                </div>
